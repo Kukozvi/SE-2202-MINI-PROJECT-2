@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Tic-Tac-Toe</title>
+</head>
+<body>
+    <b>Room:</b> <input id='room-txt' value='room-1'>
+    <button id='connect-btn'>Connect</button>
+    <label id='tab-lbl'></label>
+    <br><br>
+    <button id='host-btn' disabled>Host (play X)</button>
+    <button id='join-btn' disabled>Join (play O)</button>
+    <br><br>
+    <b>You are:</b> <label id='me-lbl'></label>
+    <br>
+    <b>Next Player:</b> <label id='next-lbl'> </label>
+    <br>
+    <b>Time left:</b> <label id='timer-lbl'></label>
+    <br>
+    <table id='gameboard' border="1">
+        <tr>
+            <td id='c1' width="50" height="50" align="center"></td>
+            <td id='c2' width="50" height="50" align="center"></td>
+            <td id='c3' width="50" height="50" align="center"></td>
+        </tr>
+        <tr>
+            <td id='c4' width="50" height="50" align="center"></td>
+            <td id='c5' width="50" height="50" align="center"></td>
+            <td id='c6' width="50" height="50" align="center"></td>
+        </tr>
+        <tr>
+            <td id='c7' width="50" height="50" align="center"></td>
+            <td id='c8' width="50" height="50" align="center"></td>
+            <td id='c9' width="50" height="50" align="center"></td>
+        </tr>
+    </table>
+    <label id='game-over-lbl'></label>
+    <br><br>
+    <b>Chat</b>
+    <br>
+    <textarea id='chat-log' rows="8" cols="40" readonly></textarea>
+    <br>
+    <input id='chat-txt' placeholder='Type a message' disabled>
+    <button id='chat-btn' disabled>Send</button>
+
+    <script src='scripts.js'></script>
+</body>
+
+</html>
